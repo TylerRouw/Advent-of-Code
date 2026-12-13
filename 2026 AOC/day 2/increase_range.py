@@ -22,9 +22,9 @@ for x in new_str:
     if x in walk:
         new_pos = walk.find(x)
         if new_pos <= pos:
-            diff = len(walk[pos:]) + len(walk[:new_pos])
+            diff = len(walk) - pos + new_pos
         else:
-            diff = len(walk[pos:new_pos])
+            diff = new_pos - pos
 
         tot_diff += diff
         pos = new_pos
