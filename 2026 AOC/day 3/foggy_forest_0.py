@@ -1,3 +1,9 @@
+#
+#
+# This solution does not work, overcomplicates the problem, and was abandoned. 
+# 
+#
+
 import numpy as np
 
 def dist(coord1, coord2):
