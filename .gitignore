@@ -1,0 +1,31 @@
+#Compiled files
+*.exe
+*.o
+*.pdb
+*.s
+
+#Python
+__pycache__/
+*.pyc
+
+#Javascript
+node_modules/
+
+#Rust
+target/
+
+#Input files
+input
+input_large.txt
+
+#secrets
+.env
+
+#Virtual studio
+.vscode/
+
+#advent of code personal stuff
+AOC_retrieval.txt
+
+#testing files
+test
